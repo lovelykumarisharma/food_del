@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="Screenshot (371)" src="https://github.com/user-attachments/assets/f6441a6e-f98c-4676-a3fe-191fd64357b8" /># 🍔 Food Delivery Web App (Tomato)
+# 🍔 Food Delivery Web App (Tomato)
 
 A full-stack food delivery web application where users can browse food items, add them to cart, and place orders with a clean and responsive UI.
 
