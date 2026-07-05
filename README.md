@@ -1,4 +1,4 @@
-# 🍔 Food Delivery Web App (Tomato)
+# 🍔 Automated Food Delivery Web Application
 
 A full-stack food delivery web application where users can browse food items, add them to cart, and place orders with a clean and responsive UI.
 
